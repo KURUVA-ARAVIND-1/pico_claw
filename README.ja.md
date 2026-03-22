@@ -3,7 +3,7 @@
 
   <h1>PicoClaw: Go で書かれた超効率 AI アシスタント</h1>
 
-  <h3>$10 ハードウェア · <10MB RAM · <1秒起動 · 行くぜ、シャコ！</h3>
+  <h3>$10 ハードウェア · 10MB RAM · ms 起動 · 行くぜ、シャコ！</h3>
   <p>
     <img src="https://img.shields.io/badge/Go-1.25+-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
     <img src="https://img.shields.io/badge/Arch-x86__64%2C%20ARM64%2C%20MIPS%2C%20RISC--V%2C%20LoongArch-blue" alt="Hardware">
