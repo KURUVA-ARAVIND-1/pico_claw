@@ -108,7 +108,7 @@ _*最近のバージョンでは急速な PR マージにより 10〜20MB にな
 
 </div>
 
-> **[ハードウェア互換性リスト](docs/hardware-compatibility.md)** — テスト済みの全ボード一覧（$5 RISC-V から Raspberry Pi、Android スマートフォンまで）。お使いのボードが未掲載？PR を送ってください！
+> **[ハードウェア互換性リスト](docs/ja/hardware-compatibility.md)** — テスト済みの全ボード一覧（$5 RISC-V から Raspberry Pi、Android スマートフォンまで）。お使いのボードが未掲載？PR を送ってください！
 
 ## 🦾 デモンストレーション
 
@@ -547,14 +547,14 @@ PicoClaw は `cron` ツールによるスケジュールリマインダーと定
 
 | トピック | 説明 |
 |---------|------|
-| [Docker & クイックスタート](docs/docker.md) | Docker Compose セットアップ、Launcher/Agent モード |
+| [Docker & クイックスタート](docs/ja/docker.md) | Docker Compose セットアップ、Launcher/Agent モード |
 | [チャットアプリ](docs/ja/chat-apps.md) | 17 以上の Channel セットアップガイド |
-| [設定](docs/configuration.md) | 環境変数、ワークスペース構成、セキュリティサンドボックス |
+| [設定](docs/ja/configuration.md) | 環境変数、ワークスペース構成、セキュリティサンドボックス |
 | [Provider とモデル](docs/ja/providers.md) | 30 以上の LLM Provider、モデルルーティング、model_list 設定 |
-| [Spawn & 非同期タスク](docs/spawn-tasks.md) | クイックタスク、spawn による長時間タスク、非同期サブエージェントオーケストレーション |
-| [トラブルシューティング](docs/troubleshooting.md) | よくある問題と解決策 |
+| [Spawn & 非同期タスク](docs/ja/spawn-tasks.md) | クイックタスク、spawn による長時間タスク、非同期サブエージェントオーケストレーション |
+| [トラブルシューティング](docs/ja/troubleshooting.md) | よくある問題と解決策 |
 | [ツール設定](docs/ja/tools_configuration.md) | ツールごとの有効/無効、exec ポリシー、MCP、Skill |
-| [ハードウェア互換性](docs/hardware-compatibility.md) | テスト済みボード、最小要件 |
+| [ハードウェア互換性](docs/ja/hardware-compatibility.md) | テスト済みボード、最小要件 |
 
 ## 🤝 コントリビュート＆ロードマップ
 

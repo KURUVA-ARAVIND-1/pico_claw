@@ -108,7 +108,7 @@ _*近期版本因快速合并 PR 可能占用 10–20MB，资源优化已列入�
 
 </div>
 
-> 📋 **[硬件兼容列表](docs/hardware-compatibility.md)** — 查看所有已测试的板卡，从 $5 RISC-V 到树莓派到安卓手机。你的板卡没在列表中？欢迎提交 PR！
+> 📋 **[硬件兼容列表](docs/zh/hardware-compatibility.md)** — 查看所有已测试的板卡，从 $5 RISC-V 到树莓派到安卓手机。你的板卡没在列表中？欢迎提交 PR！
 
 ## 🦾 演示
 
@@ -554,7 +554,7 @@ PicoClaw 通过 `cron` 工具支持定时提醒和重复任务：
 | 🔄 [异步任务与 Spawn](docs/zh/spawn-tasks.md) | 快速任务、长任务与 Spawn、异步子 Agent 编排 |
 | 🐛 [疑难解答](docs/zh/troubleshooting.md) | 常见问题与解决方案 |
 | 🔧 [工具配置](docs/zh/tools_configuration.md) | 工具启用/禁用、执行策略、MCP、Skills |
-| 📋 [硬件兼容列表](docs/hardware-compatibility.md) | 已测试板卡、最低要求 |
+| 📋 [硬件兼容列表](docs/zh/hardware-compatibility.md) | 已测试板卡、最低要求 |
 
 ## 🤝 贡献与路线图
 
