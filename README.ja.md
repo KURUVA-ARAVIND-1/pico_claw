@@ -18,7 +18,7 @@
     <a href="https://discord.gg/V4sAZ9XWpN"><img src="https://img.shields.io/badge/Discord-Community-4c60eb?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
   </p>
 
-[中文](README.zh.md) | **日本語** | [Português](README.pt-br.md) | [Tiếng Việt](README.vi.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Bahasa Indonesia](README.id.md) | [English](README.md)
+[中文](README.zh.md) | **日本語** | [Português](README.pt-br.md) | [Tiếng Việt](README.vi.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Bahasa Indonesia](README.id.md) | [Malay](README.my.md) | [English](README.md)
 
 </div>
 
@@ -96,12 +96,12 @@
 
 _*最近のバージョンでは急速な機能マージにより 10〜20MB になる場合があります。リソース最適化は計画中です。起動時間の比較は 0.8GHz シングルコアベンチマークに基づいています（下表参照）。_
 
-|                               | OpenClaw      | NanoBot                  | **PicoClaw**                              |
-| ----------------------------- | ------------- | ------------------------ | ----------------------------------------- |
-| **言語**                      | TypeScript    | Python                   | **Go**                                    |
-| **RAM**                       | >1GB          | >100MB                   | **< 10MB***                               |
-| **起動時間**</br>(0.8GHz コア) | >500秒        | >30秒                    | **<1秒**                                  |
-| **コスト**                    | Mac Mini $599 | 大半の Linux SBC </br>~$50 | **あらゆる Linux ボード**</br>**最安 $10** |
+|                                | OpenClaw      | NanoBot                    | **PicoClaw**                               |
+| ------------------------------ | ------------- | -------------------------- | ------------------------------------------ |
+| **言語**                       | TypeScript    | Python                     | **Go**                                     |
+| **RAM**                        | >1GB          | >100MB                     | **< 10MB***                                |
+| **起動時間**</br>(0.8GHz コア) | >500秒        | >30秒                      | **<1秒**                                   |
+| **コスト**                     | Mac Mini $599 | 大半の Linux SBC </br>~$50 | **あらゆる Linux ボード**</br>**最安 $10** |
 
 <img src="assets/compare.jpg" alt="PicoClaw" width="512">
 
@@ -216,7 +216,7 @@ CLI または統合チャットアプリからメッセージを 1 つ送るだ�
 
 ## 🖥️ CLI リファレンス
 
-| コマンド                    | 説明                           |
+| コマンド                  | 説明                           |
 | ------------------------- | ------------------------------ |
 | `picoclaw onboard`        | 設定＆ワークスペースの初期化     |
 | `picoclaw agent -m "..."` | エージェントとチャット           |
