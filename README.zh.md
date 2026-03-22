@@ -108,7 +108,7 @@ _*近期版本因快速合并 PR 可能占用 10–20MB，资源优化已列入�
 
 </div>
 
-> 📋 **[硬件兼容列表](docs/zh/hardware-compatibility.md)** — 查看所有已测试的板卡，从 $5 RISC-V 到树莓派到安卓手机。你的板卡没在列表中？欢迎提交 PR！
+> 📋 **[硬件兼容列表](docs/hardware-compatibility.md)** — 查看所有已测试的板卡，从 $5 RISC-V 到树莓派到安卓手机。你的板卡没在列表中？欢迎提交 PR！
 
 ## 🦾 演示
 
@@ -401,7 +401,7 @@ PicoClaw 通过 `model_list` 配置支持 30+ LLM Provider，使用 `协议/模�
 }
 ```
 
-完整 Provider 配置详情请参阅 [Providers & Models](docs/zh/providers.md)。
+完整 Provider 配置详情请参阅 [Providers & Models](docs/providers.md)。
 
 </details>
 
@@ -411,27 +411,28 @@ PicoClaw 通过 `model_list` 配置支持 30+ LLM Provider，使用 `协议/模�
 
 | Channel | 配置难度 | 协议 | 文档 |
 |---------|----------|------|------|
-| **Telegram** | 简单（bot token） | 长轮询 | [指南](docs/zh/chat-apps.md#telegram) |
-| **Discord** | 简单（bot token + intents） | WebSocket | [指南](docs/zh/chat-apps.md#discord) |
+| **Telegram** | 简单（bot token） | 长轮询 | [指南](docs/channels/telegram/README.zh.md) |
+| **Discord** | 简单（bot token + intents） | WebSocket | [指南](docs/channels/discord/README.zh.md) |
 | **WhatsApp** | 简单（扫码或 bridge URL） | 原生 / Bridge | [指南](docs/zh/chat-apps.md#whatsapp) |
-| **QQ** | 简单（AppID + AppSecret） | WebSocket | [指南](docs/channels/qq/README.md) |
-| **Slack** | 简单（bot + app token） | Socket Mode | [指南](docs/channels/slack/README.md) |
-| **Matrix** | 中等（homeserver + token） | Sync API | [指南](docs/channels/matrix/README.md) |
-| **钉钉** | 中等（client credentials） | Stream | [指南](docs/channels/dingtalk/README.md) |
-| **飞书 / Lark** | 中等（App ID + Secret） | WebSocket/SDK | [指南](docs/channels/feishu/README.md) |
-| **LINE** | 中等（credentials + webhook） | Webhook | [指南](docs/channels/line/README.md) |
-| **企业微信机器人** | 中等（webhook URL） | Webhook | [指南](docs/channels/wecom/wecom_bot/README.md) |
-| **企业微信应用** | 中等（corp credentials） | Webhook | [指南](docs/channels/wecom/wecom_app/README.md) |
-| **企业微信 AI 机器人** | 中等（token + AES key） | WebSocket / Webhook | [指南](docs/channels/wecom/wecom_aibot/README.md) |
-| **IRC** | 中等（server + nick） | IRC 协议 | [指南](docs/channels/irc/README.md) |
-| **OneBot** | 中等（WebSocket URL） | OneBot v11 | [指南](docs/channels/onebot/README.md) |
-| **MaixCam** | 简单（启用即可） | TCP socket | [指南](docs/channels/maixcam/README.md) |
+| **微信 (Weixin)** | 简单（扫码登录） | iLink API | [指南](docs/zh/chat-apps.md#weixin) |
+| **QQ** | 简单（AppID + AppSecret） | WebSocket | [指南](docs/channels/qq/README.zh.md) |
+| **Slack** | 简单（bot + app token） | Socket Mode | [指南](docs/channels/slack/README.zh.md) |
+| **Matrix** | 中等（homeserver + token） | Sync API | [指南](docs/channels/matrix/README.zh.md) |
+| **钉钉** | 中等（client credentials） | Stream | [指南](docs/channels/dingtalk/README.zh.md) |
+| **飞书 / Lark** | 中等（App ID + Secret） | WebSocket/SDK | [指南](docs/channels/feishu/README.zh.md) |
+| **LINE** | 中等（credentials + webhook） | Webhook | [指南](docs/channels/line/README.zh.md) |
+| **企业微信机器人** | 中等（webhook URL） | Webhook | [指南](docs/channels/wecom/wecom_bot/README.zh.md) |
+| **企业微信应用** | 中等（corp credentials） | Webhook | [指南](docs/channels/wecom/wecom_app/README.zh.md) |
+| **企业微信 AI 机器人** | 中等（token + AES key） | WebSocket / Webhook | [指南](docs/channels/wecom/wecom_aibot/README.zh.md) |
+| **IRC** | 中等（server + nick） | IRC 协议 | [指南](docs/zh/chat-apps.md#irc) |
+| **OneBot** | 中等（WebSocket URL） | OneBot v11 | [指南](docs/channels/onebot/README.zh.md) |
+| **MaixCam** | 简单（启用即可） | TCP socket | [指南](docs/channels/maixcam/README.zh.md) |
 | **Pico** | 简单（启用即可） | 原生协议 | 内置 |
 | **Pico Client** | 简单（WebSocket URL） | WebSocket | 内置 |
 
 > 所有基于 Webhook 的 Channel 共用同一个 Gateway HTTP 服务器（`gateway.host`:`gateway.port`，默认 `127.0.0.1:18790`）。飞书使用 WebSocket/SDK 模式，不使用共享 HTTP 服务器。
 
-详细 Channel 配置说明请参阅 [聊天应用配置](docs/zh/chat-apps.md)。
+详细 Channel 配置说明请参阅 [聊天应用配置](docs/chat-apps.md)。
 
 ## 🔧 Tools
 
@@ -450,7 +451,7 @@ PicoClaw 可以搜索网络以提供最新信息。在 `tools.web` 中配置：
 
 ### ⚙️ 其他工具
 
-PicoClaw 内置文件操作、代码执行、定时任务等工具。详情请参阅 [工具配置](docs/zh/tools_configuration.md)。
+PicoClaw 内置文件操作、代码执行、定时任务等工具。详情请参阅 [工具配置](docs/tools_configuration.md)。
 
 ## 🎯 Skills
 
@@ -480,7 +481,7 @@ picoclaw skills install <skill-name>
 }
 ```
 
-更多详情请参阅 [工具配置 - Skills](docs/zh/tools_configuration.md#skills-tool)。
+更多详情请参阅 [工具配置 - Skills](docs/tools_configuration.md#skills-tool)。
 
 ## 🔗 MCP (Model Context Protocol)
 
@@ -503,7 +504,7 @@ PicoClaw 原生支持 [MCP](https://modelcontextprotocol.io/) — 连接任意 M
 }
 ```
 
-完整 MCP 配置（stdio、SSE、HTTP 传输、Tool Discovery）请参阅 [工具配置 - MCP](docs/zh/tools_configuration.md#mcp-tool)。
+完整 MCP 配置（stdio、SSE、HTTP 传输、Tool Discovery）请参阅 [工具配置 - MCP](docs/tools_configuration.md#mcp-tool)。
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> 加入 Agent 社交网络
 
@@ -515,9 +516,8 @@ PicoClaw 原生支持 [MCP](https://modelcontextprotocol.io/) — 连接任意 M
 
 | 命令                       | 说明                   |
 | ------------------------- | ---------------------- |
-| `picoclaw onboard weixin` | 扫码连接微信个人号       |
 | `picoclaw onboard`        | 初始化配置与工作区       |
-| `picoclaw onboard weixin` | 扫码连接微信个人号       |
+| `picoclaw onboard weixin` | 扫码连接微信个人号 |
 | `picoclaw agent -m "..."` | 与 Agent 对话           |
 | `picoclaw agent`          | 交互式对话模式           |
 | `picoclaw gateway`        | 启动网关                |
@@ -554,7 +554,7 @@ PicoClaw 通过 `cron` 工具支持定时提醒和重复任务：
 | 🔄 [异步任务与 Spawn](docs/zh/spawn-tasks.md) | 快速任务、长任务与 Spawn、异步子 Agent 编排 |
 | 🐛 [疑难解答](docs/zh/troubleshooting.md) | 常见问题与解决方案 |
 | 🔧 [工具配置](docs/zh/tools_configuration.md) | 工具启用/禁用、执行策略、MCP、Skills |
-| 📋 [硬件兼容列表](docs/zh/hardware-compatibility.md) | 已测试板卡、最低要求 |
+| 📋 [硬件兼容列表](docs/hardware-compatibility.md) | 已测试板卡、最低要求 |
 
 ## 🤝 贡献与路线图
 

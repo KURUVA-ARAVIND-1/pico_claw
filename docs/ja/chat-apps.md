@@ -22,13 +22,14 @@ PicoClaw は複数のチャットプラットフォームをサポートして�
 | **LINE**             | ⭐⭐⭐ やや難      | HTTPS Webhook が必要                       | [ドキュメント](../channels/line/README.ja.md)                                                                 |
 | **WeCom (企業微信)** | ⭐⭐⭐ やや難      | グループ Bot (Webhook)、カスタムアプリ (API)、AI Bot 対応 | [Bot](../channels/wecom/wecom_bot/README.ja.md) / [App](../channels/wecom/wecom_app/README.ja.md) / [AI Bot](../channels/wecom/wecom_aibot/README.ja.md) |
 | **Feishu (飛書)**    | ⭐⭐⭐ やや難      | エンタープライズコラボレーション、機能豊富 | [ドキュメント](../channels/feishu/README.ja.md)                                                               |
-| **IRC**              | ⭐⭐ 中程度        | サーバー + TLS 設定                        | -                                                                                                               |
+| **IRC**              | ⭐⭐ 中程度        | サーバー + TLS 設定                        | [Docs](#irc) |
 | **OneBot**           | ⭐⭐ 中程度        | NapCat/Go-CQHTTP 互換、コミュニティエコシステム充実 | [ドキュメント](../channels/onebot/README.ja.md)                                                               |
 | **MaixCam**          | ⭐ 簡単            | Sipeed AI カメラハードウェア統合チャネル   | [ドキュメント](../channels/maixcam/README.ja.md)                                                              |
 | **Pico**             | ⭐ 簡単            | PicoClaw ネイティブプロトコルチャネル     |                                                                                                               |
 
 ---
 
+<a id="telegram"></a>
 <details>
 <summary><b>Telegram</b>（推奨）</summary>
 
@@ -69,6 +70,7 @@ Telegram 側はコマンドメニュー登録機能を保持し、汎用コマ�
 
 </details>
 
+<a id="discord"></a>
 <details>
 <summary><b>Discord</b></summary>
 
@@ -143,6 +145,7 @@ picoclaw gateway
 
 </details>
 
+<a id="whatsapp"></a>
 <details>
 <summary><b>WhatsApp</b>（ネイティブ whatsmeow）</summary>
 
@@ -170,6 +173,7 @@ PicoClaw は 2 つの WhatsApp 接続方式をサポートしています：
 
 </details>
 
+<a id="matrix"></a>
 <details>
 <summary><b>Matrix</b></summary>
 
@@ -204,6 +208,7 @@ picoclaw gateway
 
 </details>
 
+<a id="qq"></a>
 <details>
 <summary><b>QQ</b></summary>
 
@@ -245,6 +250,7 @@ QQ 開放プラットフォームでは、OpenClaw 互換ボットのワンク�
 
 </details>
 
+<a id="slack"></a>
 <details>
 <summary><b>Slack</b></summary>
 
@@ -278,6 +284,7 @@ picoclaw gateway
 
 </details>
 
+<a id="irc"></a>
 <details>
 <summary><b>IRC</b></summary>
 
@@ -311,6 +318,7 @@ picoclaw gateway
 
 </details>
 
+<a id="dingtalk"></a>
 <details>
 <summary><b>DingTalk</b></summary>
 
@@ -345,6 +353,7 @@ picoclaw gateway
 
 </details>
 
+<a id="line"></a>
 <details>
 <summary><b>LINE</b></summary>
 
@@ -393,6 +402,7 @@ picoclaw gateway
 
 </details>
 
+<a id="feishu"></a>
 <details>
 <summary><b>Feishu (飛書)</b></summary>
 
@@ -434,6 +444,7 @@ picoclaw gateway
 
 </details>
 
+<a id="wecom"></a>
 <details>
 <summary><b>WeCom (企業微信)</b></summary>
 
@@ -548,6 +559,7 @@ picoclaw gateway
 
 </details>
 
+<a id="onebot"></a>
 <details>
 <summary><b>OneBot（OneBot プロトコル経由の QQ）</b></summary>
 
@@ -586,6 +598,7 @@ picoclaw gateway
 
 </details>
 
+<a id="maixcam"></a>
 <details>
 <summary><b>MaixCam</b></summary>
 

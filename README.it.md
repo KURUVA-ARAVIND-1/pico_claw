@@ -411,9 +411,10 @@ Parla con il tuo PicoClaw attraverso 17+ piattaforme di messaggistica:
 
 | Channel | Configurazione | Protocollo | Docs |
 |---------|----------------|------------|------|
-| **Telegram** | Facile (bot token) | Long polling | [Guida](docs/chat-apps.md#telegram) |
-| **Discord** | Facile (bot token + intents) | WebSocket | [Guida](docs/chat-apps.md#discord) |
+| **Telegram** | Facile (bot token) | Long polling | [Guida](docs/channels/telegram/README.md) |
+| **Discord** | Facile (bot token + intents) | WebSocket | [Guida](docs/channels/discord/README.md) |
 | **WhatsApp** | Facile (QR scan o bridge URL) | Nativo / Bridge | [Guida](docs/chat-apps.md#whatsapp) |
+| **Weixin** | Facile (scan QR nativo) | iLink API | [Guida](docs/chat-apps.md#weixin) |
 | **QQ** | Facile (AppID + AppSecret) | WebSocket | [Guida](docs/channels/qq/README.md) |
 | **Slack** | Facile (bot + app token) | Socket Mode | [Guida](docs/channels/slack/README.md) |
 | **Matrix** | Medio (homeserver + token) | Sync API | [Guida](docs/channels/matrix/README.md) |
@@ -423,7 +424,7 @@ Parla con il tuo PicoClaw attraverso 17+ piattaforme di messaggistica:
 | **WeCom Bot** | Medio (webhook URL) | Webhook | [Guida](docs/channels/wecom/wecom_bot/README.md) |
 | **WeCom App** | Medio (credenziali aziendali) | Webhook | [Guida](docs/channels/wecom/wecom_app/README.md) |
 | **WeCom AI Bot** | Medio (token + AES key) | WebSocket / Webhook | [Guida](docs/channels/wecom/wecom_aibot/README.md) |
-| **IRC** | Medio (server + nick) | Protocollo IRC | [Guida](docs/channels/irc/README.md) |
+| **IRC** | Medio (server + nick) | Protocollo IRC | [Guida](docs/chat-apps.md#irc) |
 | **OneBot** | Medio (WebSocket URL) | OneBot v11 | [Guida](docs/channels/onebot/README.md) |
 | **MaixCam** | Facile (abilita) | TCP socket | [Guida](docs/channels/maixcam/README.md) |
 | **Pico** | Facile (abilita) | Protocollo nativo | Integrato |
@@ -515,8 +516,8 @@ Connetti PicoClaw al Social Network degli Agent semplicemente inviando un singol
 
 | Comando                   | Descrizione                        |
 | ------------------------- | ---------------------------------- |
-| `picoclaw onboard weixin` | Connetti account WeChat tramite QR |
 | `picoclaw onboard`        | Inizializza config & workspace     |
+| `picoclaw onboard weixin` | Connetti account WeChat tramite QR |
 | `picoclaw agent -m "..."` | Chatta con l'agent                 |
 | `picoclaw agent`          | Modalità chat interattiva          |
 | `picoclaw gateway`        | Avvia il gateway                   |
@@ -548,7 +549,7 @@ Per guide dettagliate oltre questo README:
 |-----------|-------------|
 | [Docker & Avvio Rapido](docs/docker.md) | Configurazione Docker Compose, modalità Launcher/Agent |
 | [App di Chat](docs/chat-apps.md) | Tutte le guide di configurazione per 17+ channel |
-| [Configurazione](docs/it/configuration.md) | Variabili d'ambiente, struttura del workspace, sandbox di sicurezza |
+| [Configurazione](docs/configuration.md) | Variabili d'ambiente, struttura del workspace, sandbox di sicurezza |
 | [Provider & Modelli](docs/providers.md) | 30+ provider LLM, routing dei modelli, configurazione model_list |
 | [Spawn & Task Asincroni](docs/spawn-tasks.md) | Task veloci, task lunghi con spawn, orchestrazione asincrona di sub-agent |
 | [Risoluzione Problemi](docs/troubleshooting.md) | Problemi comuni e soluzioni |

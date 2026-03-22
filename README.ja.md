@@ -108,7 +108,7 @@ _*最近のバージョンでは急速な PR マージにより 10〜20MB にな
 
 </div>
 
-> **[ハードウェア互換性リスト](docs/ja/hardware-compatibility.md)** — テスト済みの全ボード一覧（$5 RISC-V から Raspberry Pi、Android スマートフォンまで）。お使いのボードが未掲載？PR を送ってください！
+> **[ハードウェア互換性リスト](docs/hardware-compatibility.md)** — テスト済みの全ボード一覧（$5 RISC-V から Raspberry Pi、Android スマートフォンまで）。お使いのボードが未掲載？PR を送ってください！
 
 ## 🦾 デモンストレーション
 
@@ -401,7 +401,7 @@ PicoClaw は `model_list` 設定を通じて 30 以上の LLM Provider をサポ
 }
 ```
 
-Provider の完全な設定詳細は [Provider とモデル](docs/ja/providers.md) を参照してください。
+Provider の完全な設定詳細は [Provider とモデル](docs/providers.md) を参照してください。
 
 </details>
 
@@ -411,27 +411,28 @@ Provider の完全な設定詳細は [Provider とモデル](docs/ja/providers.m
 
 | Channel | セットアップ | Protocol | ドキュメント |
 |---------|------------|----------|------------|
-| **Telegram** | 簡単（bot トークン） | Long polling | [ガイド](docs/ja/chat-apps.md#telegram) |
-| **Discord** | 簡単（bot トークン + intents） | WebSocket | [ガイド](docs/ja/chat-apps.md#discord) |
+| **Telegram** | 簡単（bot トークン） | Long polling | [ガイド](docs/channels/telegram/README.ja.md) |
+| **Discord** | 簡単（bot トークン + intents） | WebSocket | [ガイド](docs/channels/discord/README.ja.md) |
 | **WhatsApp** | 簡単（QR スキャンまたは bridge URL） | Native / Bridge | [ガイド](docs/ja/chat-apps.md#whatsapp) |
-| **QQ** | 簡単（AppID + AppSecret） | WebSocket | [ガイド](docs/channels/qq/README.md) |
-| **Slack** | 簡単（bot + app トークン） | Socket Mode | [ガイド](docs/channels/slack/README.md) |
-| **Matrix** | 中級（homeserver + トークン） | Sync API | [ガイド](docs/channels/matrix/README.md) |
-| **DingTalk** | 中級（クライアント認証情報） | Stream | [ガイド](docs/channels/dingtalk/README.md) |
-| **Feishu / Lark** | 中級（App ID + Secret） | WebSocket/SDK | [ガイド](docs/channels/feishu/README.md) |
-| **LINE** | 中級（認証情報 + webhook） | Webhook | [ガイド](docs/channels/line/README.md) |
-| **WeCom Bot** | 中級（webhook URL） | Webhook | [ガイド](docs/channels/wecom/wecom_bot/README.md) |
-| **WeCom App** | 中級（corp 認証情報） | Webhook | [ガイド](docs/channels/wecom/wecom_app/README.md) |
-| **WeCom AI Bot** | 中級（トークン + AES キー） | WebSocket / Webhook | [ガイド](docs/channels/wecom/wecom_aibot/README.md) |
-| **IRC** | 中級（サーバー + nick） | IRC protocol | [ガイド](docs/channels/irc/README.md) |
-| **OneBot** | 中級（WebSocket URL） | OneBot v11 | [ガイド](docs/channels/onebot/README.md) |
-| **MaixCam** | 簡単（有効化） | TCP socket | [ガイド](docs/channels/maixcam/README.md) |
+| **微信 (Weixin)** | 簡単（QR スキャン） | iLink API | [ガイド](docs/ja/chat-apps.md#weixin) |
+| **QQ** | 簡単（AppID + AppSecret） | WebSocket | [ガイド](docs/channels/qq/README.ja.md) |
+| **Slack** | 簡単（bot + app トークン） | Socket Mode | [ガイド](docs/channels/slack/README.ja.md) |
+| **Matrix** | 中級（homeserver + トークン） | Sync API | [ガイド](docs/channels/matrix/README.ja.md) |
+| **DingTalk** | 中級（クライアント認証情報） | Stream | [ガイド](docs/channels/dingtalk/README.ja.md) |
+| **Feishu / Lark** | 中級（App ID + Secret） | WebSocket/SDK | [ガイド](docs/channels/feishu/README.ja.md) |
+| **LINE** | 中級（認証情報 + webhook） | Webhook | [ガイド](docs/channels/line/README.ja.md) |
+| **WeCom Bot** | 中級（webhook URL） | Webhook | [ガイド](docs/channels/wecom/wecom_bot/README.ja.md) |
+| **WeCom App** | 中級（corp 認証情報） | Webhook | [ガイド](docs/channels/wecom/wecom_app/README.ja.md) |
+| **WeCom AI Bot** | 中級（トークン + AES キー） | WebSocket / Webhook | [ガイド](docs/channels/wecom/wecom_aibot/README.ja.md) |
+| **IRC** | 中級（サーバー + nick） | IRC protocol | [ガイド](docs/ja/chat-apps.md#irc) |
+| **OneBot** | 中級（WebSocket URL） | OneBot v11 | [ガイド](docs/channels/onebot/README.ja.md) |
+| **MaixCam** | 簡単（有効化） | TCP socket | [ガイド](docs/channels/maixcam/README.ja.md) |
 | **Pico** | 簡単（有効化） | Native protocol | 内蔵 |
 | **Pico Client** | 簡単（WebSocket URL） | WebSocket | 内蔵 |
 
 > webhook ベースのすべての Channel は単一の Gateway HTTP サーバー（`gateway.host`:`gateway.port`、デフォルト `127.0.0.1:18790`）を共有します。Feishu は WebSocket/SDK モードを使用し、共有 HTTP サーバーを使用しません。
 
-Channel の詳細なセットアップ手順は [チャットアプリ設定](docs/ja/chat-apps.md) を参照してください。
+Channel の詳細なセットアップ手順は [チャットアプリ設定](docs/chat-apps.md) を参照してください。
 
 ## 🔧 ツール
 
@@ -450,7 +451,7 @@ PicoClaw は最新情報を提供するために Web を検索できます。`to
 
 ### ⚙️ その他のツール
 
-PicoClaw にはファイル操作、コード実行、スケジューリングなどの組み込みツールが含まれています。詳細は [ツール設定](docs/ja/tools_configuration.md) を参照してください。
+PicoClaw にはファイル操作、コード実行、スケジューリングなどの組み込みツールが含まれています。詳細は [ツール設定](docs/tools_configuration.md) を参照してください。
 
 ## 🎯 Skill
 
@@ -480,7 +481,7 @@ picoclaw skills install <skill-name>
 }
 ```
 
-詳細は [ツール設定 - Skill](docs/ja/tools_configuration.md#skills-tool) を参照してください。
+詳細は [ツール設定 - Skill](docs/tools_configuration.md#skills-tool) を参照してください。
 
 ## 🔗 MCP（Model Context Protocol）
 
@@ -503,7 +504,7 @@ PicoClaw は [MCP](https://modelcontextprotocol.io/) をネイティブサポー
 }
 ```
 
-MCP の完全な設定（stdio、SSE、HTTP トランスポート、Tool Discovery）は [ツール設定 - MCP](docs/ja/tools_configuration.md#mcp-tool) を参照してください。
+MCP の完全な設定（stdio、SSE、HTTP トランスポート、Tool Discovery）は [ツール設定 - MCP](docs/tools_configuration.md#mcp-tool) を参照してください。
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> エージェントソーシャルネットワークに参加
 
@@ -515,8 +516,8 @@ CLI または統合チャットアプリからメッセージを 1 つ送るだ�
 
 | コマンド                    | 説明                           |
 | ------------------------- | ------------------------------ |
-| `picoclaw onboard weixin` | WeChat アカウントを QR コードで接続 |
 | `picoclaw onboard`        | 設定＆ワークスペースの初期化     |
+| `picoclaw onboard weixin` | WeChat アカウントを QR で接続 |
 | `picoclaw agent -m "..."` | Agent とチャット                |
 | `picoclaw agent`          | インタラクティブチャットモード   |
 | `picoclaw gateway`        | Gateway を起動                  |
@@ -546,14 +547,14 @@ PicoClaw は `cron` ツールによるスケジュールリマインダーと定
 
 | トピック | 説明 |
 |---------|------|
-| [Docker & クイックスタート](docs/ja/docker.md) | Docker Compose セットアップ、Launcher/Agent モード |
-| [チャットアプリ](docs/ja/chat-apps.md) | 17 以上の Channel セットアップガイド |
-| [設定](docs/ja/configuration.md) | 環境変数、ワークスペース構成、セキュリティサンドボックス |
-| [Provider とモデル](docs/ja/providers.md) | 30 以上の LLM Provider、モデルルーティング、model_list 設定 |
-| [Spawn & 非同期タスク](docs/ja/spawn-tasks.md) | クイックタスク、spawn による長時間タスク、非同期サブエージェントオーケストレーション |
-| [トラブルシューティング](docs/ja/troubleshooting.md) | よくある問題と解決策 |
-| [ツール設定](docs/ja/tools_configuration.md) | ツールごとの有効/無効、exec ポリシー、MCP、Skill |
-| [ハードウェア互換性](docs/ja/hardware-compatibility.md) | テスト済みボード、最小要件 |
+| [Docker & クイックスタート](docs/docker.md) | Docker Compose セットアップ、Launcher/Agent モード |
+| [チャットアプリ](docs/chat-apps.md) | 17 以上の Channel セットアップガイド |
+| [設定](docs/configuration.md) | 環境変数、ワークスペース構成、セキュリティサンドボックス |
+| [Provider とモデル](docs/providers.md) | 30 以上の LLM Provider、モデルルーティング、model_list 設定 |
+| [Spawn & 非同期タスク](docs/spawn-tasks.md) | クイックタスク、spawn による長時間タスク、非同期サブエージェントオーケストレーション |
+| [トラブルシューティング](docs/troubleshooting.md) | よくある問題と解決策 |
+| [ツール設定](docs/tools_configuration.md) | ツールごとの有効/無効、exec ポリシー、MCP、Skill |
+| [ハードウェア互換性](docs/hardware-compatibility.md) | テスト済みボード、最小要件 |
 
 ## 🤝 コントリビュート＆ロードマップ
 

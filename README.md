@@ -428,43 +428,7 @@ Talk to your PicoClaw through 17+ messaging platforms:
 | **OneBot** | Medium (WebSocket URL) | OneBot v11 | [Guide](docs/channels/onebot/README.md) |
 | **MaixCam** | Easy (enable) | TCP socket | [Guide](docs/channels/maixcam/README.md) |
 | **Pico** | Easy (enable) | Native protocol | Built-in |
-| **Weixin** | Easy (Native QR scan) | iLink API | [Guide](docs/channels/weixin/README.md) |
 | **Pico Client** | Easy (WebSocket URL) | WebSocket | Built-in |
-
-<details>
-<summary><b>Weixin</b> (WeChat Personal)</summary>
-
-PicoClaw supports connecting to your personal WeChat account using the official Tencent iLink API.
-
-**1. Login**
-
-Run the interactive QR login flow:
-```bash
-picoclaw onboard weixin
-```
-Scan the printed QR code with your WeChat mobile app. On success, the token is saved to your config.
-
-**2. Configure**
-
-(Optional) Update `allow_from` with your WeChat User ID to restrict who can message the bot:
-```json
-{
-  "channels": {
-    "weixin": {
-      "enabled": true,
-      "token": "YOUR_TOKEN",
-      "allow_from": ["YOUR_USER_ID"]
-    }
-  }
-}
-```
-
-**3. Run**
-```bash
-picoclaw gateway
-```
-
-</details>
 
 > All webhook-based channels share a single Gateway HTTP server (`gateway.host`:`gateway.port`, default `127.0.0.1:18790`). Feishu uses WebSocket/SDK mode and does not use the shared HTTP server.
 
@@ -552,7 +516,6 @@ Connect PicoClaw to the Agent Social Network simply by sending a single message 
 
 | Command                   | Description                      |
 | ------------------------- | -------------------------------- |
-| `picoclaw onboard weixin` | Connect WeChat account via QR |
 | `picoclaw onboard`        | Initialize config & workspace    |
 | `picoclaw onboard weixin` | Connect WeChat account via QR |
 | `picoclaw agent -m "..."` | Chat with the agent              |
