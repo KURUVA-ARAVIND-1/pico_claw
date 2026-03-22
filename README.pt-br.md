@@ -409,7 +409,7 @@ O PicoClaw suporta mais de 30 providers de LLM através da configuração `model
 }
 ```
 
-Para detalhes completos de configuração de providers, veja [Providers & Models](docs/providers.md).
+Para detalhes completos de configuração de providers, veja [Providers & Models](docs/pt-br/providers.md).
 
 </details>
 
@@ -441,7 +441,7 @@ Converse com seu PicoClaw por meio de mais de 17 plataformas de mensagens:
 
 > Todos os channels baseados em webhook compartilham um único servidor HTTP do Gateway (`gateway.host`:`gateway.port`, padrão `127.0.0.1:18790`). O Feishu usa modo WebSocket/SDK e não utiliza o servidor HTTP compartilhado.
 
-Para instruções detalhadas de configuração de channels, veja [Configuração de Apps de Chat](docs/chat-apps.md).
+Para instruções detalhadas de configuração de channels, veja [Configuração de Apps de Chat](docs/pt-br/chat-apps.md).
 
 <!-- SPLICE_11 -->
 ## 🔧 Ferramentas
@@ -461,7 +461,7 @@ O PicoClaw pode pesquisar na web para fornecer informações atualizadas. Config
 
 ### ⚙️ Outras Ferramentas
 
-O PicoClaw inclui ferramentas integradas para operações de arquivo, execução de código, agendamento e mais. Veja [Configuração de Ferramentas](docs/tools_configuration.md) para detalhes.
+O PicoClaw inclui ferramentas integradas para operações de arquivo, execução de código, agendamento e mais. Veja [Configuração de Ferramentas](docs/pt-br/tools_configuration.md) para detalhes.
 
 ## 🎯 Skills
 
@@ -491,7 +491,7 @@ Adicione ao seu `config.json`:
 }
 ```
 
-Para mais detalhes, veja [Configuração de Ferramentas - Skills](docs/tools_configuration.md#skills-tool).
+Para mais detalhes, veja [Configuração de Ferramentas - Skills](docs/pt-br/tools_configuration.md#skills-tool).
 
 ## 🔗 MCP (Model Context Protocol)
 
@@ -514,7 +514,7 @@ O PicoClaw suporta nativamente o [MCP](https://modelcontextprotocol.io/) — con
 }
 ```
 
-Para configuração completa de MCP (transportes stdio, SSE, HTTP, Tool Discovery), veja [Configuração de Ferramentas - MCP](docs/tools_configuration.md#mcp-tool).
+Para configuração completa de MCP (transportes stdio, SSE, HTTP, Tool Discovery), veja [Configuração de Ferramentas - MCP](docs/pt-br/tools_configuration.md#mcp-tool).
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> Junte-se à Rede Social de Agents
 
@@ -560,12 +560,12 @@ Para guias detalhados além deste README:
 | Tópico | Descrição |
 |--------|-----------|
 | [Docker & Início Rápido](docs/docker.md) | Configuração do Docker Compose, modos Launcher/Agent |
-| [Apps de Chat](docs/chat-apps.md) | Guias de configuração para todos os 17+ channels |
+| [Apps de Chat](docs/pt-br/chat-apps.md) | Guias de configuração para todos os 17+ channels |
 | [Configuração](docs/configuration.md) | Variáveis de ambiente, layout do workspace, sandbox de segurança |
-| [Providers & Models](docs/providers.md) | 30+ providers de LLM, roteamento de modelos, configuração de model_list |
+| [Providers & Models](docs/pt-br/providers.md) | 30+ providers de LLM, roteamento de modelos, configuração de model_list |
 | [Spawn & Tarefas Assíncronas](docs/spawn-tasks.md) | Tarefas rápidas, tarefas longas com spawn, orquestração assíncrona de sub-agents |
 | [Solução de Problemas](docs/troubleshooting.md) | Problemas comuns e soluções |
-| [Configuração de Ferramentas](docs/tools_configuration.md) | Habilitar/desabilitar por ferramenta, políticas de exec, MCP, Skills |
+| [Configuração de Ferramentas](docs/pt-br/tools_configuration.md) | Habilitar/desabilitar por ferramenta, políticas de exec, MCP, Skills |
 | [Compatibilidade de Hardware](docs/hardware-compatibility.md) | Placas testadas, requisitos mínimos |
 
 ## 🤝 Contribuir & Roadmap

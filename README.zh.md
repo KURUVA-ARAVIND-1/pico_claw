@@ -401,7 +401,7 @@ PicoClaw 通过 `model_list` 配置支持 30+ LLM Provider，使用 `协议/模�
 }
 ```
 
-完整 Provider 配置详情请参阅 [Providers & Models](docs/providers.md)。
+完整 Provider 配置详情请参阅 [Providers & Models](docs/zh/providers.md)。
 
 </details>
 
@@ -432,7 +432,7 @@ PicoClaw 通过 `model_list` 配置支持 30+ LLM Provider，使用 `协议/模�
 
 > 所有基于 Webhook 的 Channel 共用同一个 Gateway HTTP 服务器（`gateway.host`:`gateway.port`，默认 `127.0.0.1:18790`）。飞书使用 WebSocket/SDK 模式，不使用共享 HTTP 服务器。
 
-详细 Channel 配置说明请参阅 [聊天应用配置](docs/chat-apps.md)。
+详细 Channel 配置说明请参阅 [聊天应用配置](docs/zh/chat-apps.md)。
 
 ## 🔧 Tools
 
@@ -451,7 +451,7 @@ PicoClaw 可以搜索网络以提供最新信息。在 `tools.web` 中配置：
 
 ### ⚙️ 其他工具
 
-PicoClaw 内置文件操作、代码执行、定时任务等工具。详情请参阅 [工具配置](docs/tools_configuration.md)。
+PicoClaw 内置文件操作、代码执行、定时任务等工具。详情请参阅 [工具配置](docs/zh/tools_configuration.md)。
 
 ## 🎯 Skills
 
@@ -481,7 +481,7 @@ picoclaw skills install <skill-name>
 }
 ```
 
-更多详情请参阅 [工具配置 - Skills](docs/tools_configuration.md#skills-tool)。
+更多详情请参阅 [工具配置 - Skills](docs/zh/tools_configuration.md#skills-tool)。
 
 ## 🔗 MCP (Model Context Protocol)
 
@@ -504,7 +504,7 @@ PicoClaw 原生支持 [MCP](https://modelcontextprotocol.io/) — 连接任意 M
 }
 ```
 
-完整 MCP 配置（stdio、SSE、HTTP 传输、Tool Discovery）请参阅 [工具配置 - MCP](docs/tools_configuration.md#mcp-tool)。
+完整 MCP 配置（stdio、SSE、HTTP 传输、Tool Discovery）请参阅 [工具配置 - MCP](docs/zh/tools_configuration.md#mcp-tool)。
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> 加入 Agent 社交网络
 

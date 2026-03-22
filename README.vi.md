@@ -401,7 +401,7 @@ PicoClaw hỗ trợ 30+ Provider LLM thông qua cấu hình `model_list`. Sử d
 }
 ```
 
-Để biết chi tiết cấu hình provider đầy đủ, xem [Providers & Models](docs/providers.md).
+Để biết chi tiết cấu hình provider đầy đủ, xem [Providers & Models](docs/vi/providers.md).
 
 </details>
 
@@ -432,7 +432,7 @@ Trò chuyện với PicoClaw của bạn qua 17+ nền tảng nhắn tin:
 
 > Tất cả các Channel dựa trên webhook dùng chung một Gateway HTTP server (`gateway.host`:`gateway.port`, mặc định `127.0.0.1:18790`). Feishu sử dụng chế độ WebSocket/SDK và không dùng HTTP server chung.
 
-Để biết hướng dẫn thiết lập Channel chi tiết, xem [Cấu hình Ứng dụng Chat](docs/chat-apps.md).
+Để biết hướng dẫn thiết lập Channel chi tiết, xem [Cấu hình Ứng dụng Chat](docs/vi/chat-apps.md).
 
 ## 🔧 Tools
 
@@ -451,7 +451,7 @@ PicoClaw có thể tìm kiếm web để cung cấp thông tin cập nhật. C�
 
 ### ⚙️ Các Tools Khác
 
-PicoClaw bao gồm các tool tích hợp sẵn cho thao tác tệp, thực thi mã, lên lịch và nhiều hơn nữa. Xem [Cấu hình Tools](docs/tools_configuration.md) để biết chi tiết.
+PicoClaw bao gồm các tool tích hợp sẵn cho thao tác tệp, thực thi mã, lên lịch và nhiều hơn nữa. Xem [Cấu hình Tools](docs/vi/tools_configuration.md) để biết chi tiết.
 
 ## 🎯 Skills
 
@@ -481,7 +481,7 @@ Thêm vào `config.json` của bạn:
 }
 ```
 
-Để biết thêm chi tiết, xem [Cấu hình Tools - Skills](docs/tools_configuration.md#skills-tool).
+Để biết thêm chi tiết, xem [Cấu hình Tools - Skills](docs/vi/tools_configuration.md#skills-tool).
 
 ## 🔗 MCP (Model Context Protocol)
 
@@ -504,7 +504,7 @@ PicoClaw hỗ trợ [MCP](https://modelcontextprotocol.io/) gốc — kết nố
 }
 ```
 
-Để biết cấu hình MCP đầy đủ (stdio, SSE, HTTP transports, Tool Discovery), xem [Cấu hình Tools - MCP](docs/tools_configuration.md#mcp-tool).
+Để biết cấu hình MCP đầy đủ (stdio, SSE, HTTP transports, Tool Discovery), xem [Cấu hình Tools - MCP](docs/vi/tools_configuration.md#mcp-tool).
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> Tham gia Mạng xã hội Agent
 
@@ -548,12 +548,12 @@ PicoClaw hỗ trợ nhắc nhở đã lên lịch và tác vụ định kỳ th�
 | Chủ đề | Mô tả |
 |--------|-------|
 | [Docker & Khởi động Nhanh](docs/docker.md) | Thiết lập Docker Compose, chế độ Launcher/Agent |
-| [Ứng dụng Chat](docs/chat-apps.md) | Hướng dẫn thiết lập 17+ Channel |
+| [Ứng dụng Chat](docs/vi/chat-apps.md) | Hướng dẫn thiết lập 17+ Channel |
 | [Cấu hình](docs/configuration.md) | Biến môi trường, bố cục workspace, sandbox bảo mật |
-| [Providers & Models](docs/providers.md) | 30+ Provider LLM, định tuyến mô hình, cấu hình model_list |
+| [Providers & Models](docs/vi/providers.md) | 30+ Provider LLM, định tuyến mô hình, cấu hình model_list |
 | [Spawn & Tác vụ Bất đồng bộ](docs/spawn-tasks.md) | Tác vụ nhanh, tác vụ dài với spawn, điều phối sub-agent bất đồng bộ |
 | [Khắc phục sự cố](docs/troubleshooting.md) | Các vấn đề thường gặp và giải pháp |
-| [Cấu hình Tools](docs/tools_configuration.md) | Bật/tắt từng tool, chính sách exec, MCP, Skills |
+| [Cấu hình Tools](docs/vi/tools_configuration.md) | Bật/tắt từng tool, chính sách exec, MCP, Skills |
 | [Tương thích Phần cứng](docs/hardware-compatibility.md) | Các board đã kiểm tra, yêu cầu tối thiểu |
 
 ## 🤝 Đóng góp & Lộ trình

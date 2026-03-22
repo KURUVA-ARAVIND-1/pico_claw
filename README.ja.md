@@ -401,7 +401,7 @@ PicoClaw は `model_list` 設定を通じて 30 以上の LLM Provider をサポ
 }
 ```
 
-Provider の完全な設定詳細は [Provider とモデル](docs/providers.md) を参照してください。
+Provider の完全な設定詳細は [Provider とモデル](docs/ja/providers.md) を参照してください。
 
 </details>
 
@@ -432,7 +432,7 @@ Provider の完全な設定詳細は [Provider とモデル](docs/providers.md) 
 
 > webhook ベースのすべての Channel は単一の Gateway HTTP サーバー（`gateway.host`:`gateway.port`、デフォルト `127.0.0.1:18790`）を共有します。Feishu は WebSocket/SDK モードを使用し、共有 HTTP サーバーを使用しません。
 
-Channel の詳細なセットアップ手順は [チャットアプリ設定](docs/chat-apps.md) を参照してください。
+Channel の詳細なセットアップ手順は [チャットアプリ設定](docs/ja/chat-apps.md) を参照してください。
 
 ## 🔧 ツール
 
@@ -451,7 +451,7 @@ PicoClaw は最新情報を提供するために Web を検索できます。`to
 
 ### ⚙️ その他のツール
 
-PicoClaw にはファイル操作、コード実行、スケジューリングなどの組み込みツールが含まれています。詳細は [ツール設定](docs/tools_configuration.md) を参照してください。
+PicoClaw にはファイル操作、コード実行、スケジューリングなどの組み込みツールが含まれています。詳細は [ツール設定](docs/ja/tools_configuration.md) を参照してください。
 
 ## 🎯 Skill
 
@@ -481,7 +481,7 @@ picoclaw skills install <skill-name>
 }
 ```
 
-詳細は [ツール設定 - Skill](docs/tools_configuration.md#skills-tool) を参照してください。
+詳細は [ツール設定 - Skill](docs/ja/tools_configuration.md#skills-tool) を参照してください。
 
 ## 🔗 MCP（Model Context Protocol）
 
@@ -504,7 +504,7 @@ PicoClaw は [MCP](https://modelcontextprotocol.io/) をネイティブサポー
 }
 ```
 
-MCP の完全な設定（stdio、SSE、HTTP トランスポート、Tool Discovery）は [ツール設定 - MCP](docs/tools_configuration.md#mcp-tool) を参照してください。
+MCP の完全な設定（stdio、SSE、HTTP トランスポート、Tool Discovery）は [ツール設定 - MCP](docs/ja/tools_configuration.md#mcp-tool) を参照してください。
 
 ## <img src="assets/clawdchat-icon.png" width="24" height="24" alt="ClawdChat"> エージェントソーシャルネットワークに参加
 
@@ -548,12 +548,12 @@ PicoClaw は `cron` ツールによるスケジュールリマインダーと定
 | トピック | 説明 |
 |---------|------|
 | [Docker & クイックスタート](docs/docker.md) | Docker Compose セットアップ、Launcher/Agent モード |
-| [チャットアプリ](docs/chat-apps.md) | 17 以上の Channel セットアップガイド |
+| [チャットアプリ](docs/ja/chat-apps.md) | 17 以上の Channel セットアップガイド |
 | [設定](docs/configuration.md) | 環境変数、ワークスペース構成、セキュリティサンドボックス |
-| [Provider とモデル](docs/providers.md) | 30 以上の LLM Provider、モデルルーティング、model_list 設定 |
+| [Provider とモデル](docs/ja/providers.md) | 30 以上の LLM Provider、モデルルーティング、model_list 設定 |
 | [Spawn & 非同期タスク](docs/spawn-tasks.md) | クイックタスク、spawn による長時間タスク、非同期サブエージェントオーケストレーション |
 | [トラブルシューティング](docs/troubleshooting.md) | よくある問題と解決策 |
-| [ツール設定](docs/tools_configuration.md) | ツールごとの有効/無効、exec ポリシー、MCP、Skill |
+| [ツール設定](docs/ja/tools_configuration.md) | ツールごとの有効/無効、exec ポリシー、MCP、Skill |
 | [ハードウェア互換性](docs/hardware-compatibility.md) | テスト済みボード、最小要件 |
 
 ## 🤝 コントリビュート＆ロードマップ
